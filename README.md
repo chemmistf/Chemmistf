@@ -1,16 +1,20 @@
-## Hi there 👋
+# 
 
-<!--
-**chemmistf/Chemmistf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Professional .NET developer with 5+ years of work experience and solid achievements.
 
-Here are some ideas to get you started:
+Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![C#](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
+![.NET](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
+![Git](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
+![SQL](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
+![CI/CD](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
+
+Links
+
+🔗 [https://klimovsk.hh.ru  ](https://hh.ru/resume/faa22257ff1016feca0039ed1f64416c375469)
+
+![Profile image 1](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
+![Profile image 2](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
+![Profile image 3](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
+![Profile image 4](https://raw.githubusercontent.com/Akilaydin/Akilaydin/main/path-to-image)
